@@ -1,0 +1,63 @@
+{
+  "title": "Agriculture of Tamil Nadu",
+  "framework": "SCALE",
+  "subject": {
+    "primary": "Traditional Tamil Nadu agriculture",
+    "people": [
+      "Tamil farmers wearing traditional white dhotis and cotton sarees",
+      "Farmers working together in agricultural fields"
+    ],
+    "elements": [
+      "Green paddy fields",
+      "Bullocks and traditional plough",
+      "Tractor",
+      "Coconut trees",
+      "Banana plantations",
+      "Water irrigation channels",
+      "Traditional farming tools"
+    ]
+  },
+  "composition": {
+    "view": "Wide-angle cinematic landscape",
+    "foreground": "A farmer planting young rice seedlings in a flooded paddy field",
+    "midground": "Farmers working together and a pair of bullocks pulling a traditional plough",
+    "background": "Vast green agricultural fields, coconut trees and distant mountains",
+    "visual_balance": "Harmonious combination of traditional farming and modern agricultural practices",
+    "perspective": "Eye-level perspective with deep landscape visibility"
+  },
+  "action": {
+    "primary": "Farmers cultivating and planting rice seedlings",
+    "secondary": [
+      "Bullocks ploughing the farmland",
+      "Farmers harvesting crops",
+      "Water flowing through irrigation channels",
+      "Farmers transporting harvested paddy"
+    ],
+    "mood": "Hardworking, peaceful, community-driven and culturally connected"
+  },
+  "location": {
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region": "Cauvery Delta",
+    "reference_locations": [
+      "Thanjavur",
+      "Kumbakonam",
+      "Tiruchirappalli"
+    ],
+    "environment": "Rural South Indian agricultural village",
+    "climate": "Tropical agricultural landscape"
+  },
+  "aesthetic": {
+    "style": "Photorealistic cinematic photography",
+    "lighting": "Warm golden-hour morning sunlight",
+    "color_palette": [
+      "Lush paddy green",
+      "Earthy brown",
+      "Natural blue sky",
+      "Golden sunlight"
+    ],
+    "details": "Highly detailed crops, realistic water reflections, natural human expressions and authentic Tamil rural clothing",
+    "quality": "Ultra-high resolution, 8K, realistic textures",
+    "atmosphere": "Traditional Tamil heritage, agricultural prosperity and connection with nature"
+  }
+}
