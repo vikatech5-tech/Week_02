@@ -1,6 +1,7 @@
 ﻿import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
+
 # import os
 load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
@@ -15,4 +16,3 @@ for i, prompt in enumerate(prompts, start=1):
     print(f"Question {i}: {prompt}")
     response = llm.invoke(prompt)
     print(f"Answer {i}: {response.content}")
-    
